@@ -20,4 +20,4 @@
 ***
 
 ### protected override void PostProcess()
-* 퍼즐이 풀렸다는 solveFlag를 켜고, 잠겼던 door의 ChainOperation을 실행
+* 퍼즐이 풀렸다는 solveFlag를 켜고, 잠겼던 door의 [ChainOperation](https://github.com/ProjectKKR/Oblivion/wiki/Door-:-GameItems#public-override-void-chainoperation-int-casenum)을 실행
