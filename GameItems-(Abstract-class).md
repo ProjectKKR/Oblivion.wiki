@@ -1,0 +1,6 @@
+* public void ClickInteraction (GameItems equipped)
+* public void ZoomIn()
+* public abstract void ChainOperation (int caseNum)
+* protected abstract bool EquippedItemCheck (GameItems equipped)
+* protected abstract void Interaction()
+* protected abstract void PostProcess()
