@@ -14,6 +14,7 @@
 * [LightController](https://github.com/ProjectKKR/Oblivion/wiki/LightController)
 * [LightSwitchController : GameItems](https://github.com/ProjectKKR/Oblivion/wiki/LightSwitchController-:-GameItems)
 * [LoadGameTrigger](https://github.com/ProjectKKR/Oblivion/wiki/LoadGameTrigger)
+* [MainDoor : GameItems](https://github.com/ProjectKKR/Oblivion/wiki/MainDoor-:-GameItems)
 * [NewGameTrigger](https://github.com/ProjectKKR/Oblivion/wiki/NewGameTrigger)
 * [PlayerController](https://github.com/ProjectKKR/Oblivion/wiki/PlayerController)
 * [PuzzleManager : GameItems](https://github.com/ProjectKKR/Oblivion/wiki/PuzzleManager-:-GameItems)
