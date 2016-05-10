@@ -1,4 +1,4 @@
-* Inherit IPointerClickHandler to use OnPointerClick
+* Inherit [IPointerClickHandler](http://docs.unity3d.com/ScriptReference/EventSystems.IPointerClickHandler.html) to use OnPointerClick
 
 ### void Start()
 * 인벤토리 UI의 위치 초기값을 설정함
