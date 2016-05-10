@@ -10,14 +10,14 @@
 
 ### public void Add (GameItems Item)
 * itemList에 Item을 추가
-* Refresh() 함수를 호출
+* [Refresh()](https://github.com/ProjectKKR/Oblivion/wiki/InventoryItemController#private-void-refresh) 함수를 호출
 
 ***
 
 ### public void Clicked (int number)
 * 현재 장착중인 아이템을 클릭하면 선택 해제 (equipIndex = -1)
 * 그렇지 않은 아이템을 클릭하면 선택 (equipIndex = number)
-* Refresh() 함수를 호출
+* [Refresh()](https://github.com/ProjectKKR/Oblivion/wiki/InventoryItemController#private-void-refresh) 함수를 호출
 
 ***
 
