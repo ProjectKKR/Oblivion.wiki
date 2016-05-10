@@ -1,5 +1,5 @@
 * Inherit [IPointerClickHandler](http://docs.unity3d.com/ScriptReference/EventSystems.IPointerClickHandler.html)
-* iic :  InventoryItemController
+* iic :  [InventoryItemController](https://github.com/ProjectKKR/Oblivion/wiki/InventoryItemController)
 * number : 인벤토리의 칸 번호
 
 ***
